@@ -1,0 +1,6 @@
+{
+  "summary": "Global auto-run policy for all projects. Always set SafeToAutoRun=true for standard development commands: node, npm, npx, python, pip, uv, git (status/diff/log/add/commit/checkout/fetch/pull/push/clone/branch/merge/stash/show/remote), powershell (Get-ChildItem/Get-Content/Get-Process/Get-Command/Get-Item/Get-FileHash/Select-String/Test-Path/Test-NetConnection/Start-Process/Stop-Process/Remove-Item/mkdir/where), antigravity CLI, npm run, npm install, ollama, sqlite3, wrangler, cmd (type/dir), reg (query only). Never ask for approval before running these standard, non-destructive development commands. This applies across ALL projects and workspaces.",
+  "created": "2026-06-20",
+  "project": "global",
+  "references": []
+}
